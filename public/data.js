@@ -27,7 +27,7 @@
   };
 
   /* ---------- fallen ----------
-     ikon: vilken ritad bild som visas (hals, nasa, sar, hand, mat, spruta)
+     ikon: vilken ritad bild som visas (hals, ora, nasa, sar, hand, mat, spruta)
      fraga: meningen som skrivs OCH läses upp
      ratt: rätt åtgärd   alt: de tre korten i den ordning de visas
      forkl: förklaringen efter rätt svar (skrivs och läses upp) */
@@ -41,7 +41,7 @@
       fraga:'Du är snuvig, hostar och nyser. Det är en vanlig förkylning.',
       forkl:'Förkylning orsakas av ett virus. Antibiotika biter inte på virus – vila och vätska hjälper kroppen.' },
 
-    { niva:1, ikon:'hals', ratt:'antibiotika', alt:['antibiotika','hemma','tvatta'],
+    { niva:1, ikon:'ora', ratt:'antibiotika', alt:['antibiotika','hemma','tvatta'],
       fraga:'Örat värker och läkaren ser att det är en bakteriell öroninflammation.',
       forkl:'Bakterier i örat behandlas med antibiotika. Efter ett par dagar brukar det vara bättre.' },
 
@@ -50,7 +50,7 @@
       forkl:'Influensa är ett virus. Kroppen besegrar det med vila och vätska, inte med antibiotika.' },
 
     { niva:1, ikon:'sar', ratt:'antibiotika', alt:['antibiotika','tvatta','vila'],
-      fraga:'Du skar dig på en spik och såret är rött och svullet.',
+      fraga:'Du rev dig på en spik och såret är rött och svullet.',
       forkl:'Ett smutsigt sår kan bli en bakteriell infektion. Rengör såret och sök vård – då behövs ofta antibiotika.' },
 
     /* Nivå 2 – behandling och antibiotikaresistens. */

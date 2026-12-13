@@ -33,7 +33,7 @@ window.__ROST = {
  "Bakterier i örat behandlas med antibiotika. Efter ett par dagar brukar det vara bättre.": "462c527bbc",
  "Hela familjen har influensa med feber, hosta och värk i kroppen.": "e4bd054ecc",
  "Influensa är ett virus. Kroppen besegrar det med vila och vätska, inte med antibiotika.": "00858f3f9b",
- "Du skar dig på en spik och såret är rött och svullet.": "9be9e71c10",
+ "Du rev dig på en spik och såret är rött och svullet.": "3fa36588c2",
  "Ett smutsigt sår kan bli en bakteriell infektion. Rengör såret och sök vård – då behövs ofta antibiotika.": "7544d52879",
  "Du mår mycket bättre efter tre dagar, men antibiotikakuren är på fem dagar.": "33339b0b64",
  "Fullfölj hela kuren! De starkaste bakterierna dör sist, och slutar du för tidigt kan de överleva och bli resistenta.": "e10f6fd163",

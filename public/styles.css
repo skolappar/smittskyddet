@@ -37,6 +37,7 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 #prickar i.gjord{background:var(--accent)}
 #prickar i.nu{background:var(--guld);transform:scale(1.25)}
 #ljud{min-width:48px;min-height:48px;font-size:1.3rem;background:#fff;border:2px solid var(--kant);border-radius:12px}
+@media (max-width:420px){#hud{gap:6px;flex-wrap:nowrap}#nivaKnapp{min-width:0;padding:8px 10px}#prickar{gap:4px}#prickar i{width:10px;height:10px}}
 
 /* ---------- spelplan ---------- */
 #spel{flex:1 1 auto;display:flex;flex-direction:column;gap:8px;padding:6px 12px 12px 92px;min-height:0}

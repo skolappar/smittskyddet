@@ -38,7 +38,7 @@ const ATGARD_NAMES = new Set(Object.keys(D.ATGARD));
 kolla(D.FALL.length === 15, 'antal fall ska vara 15, är ' + D.FALL.length);
 kolla(FACIT.length === D.FALL.length, 'facitlistan har fel längd');
 let antalPerNiva = { 1: 0, 2: 0, 3: 0 };
-const ikoner = new Set(['hals', 'nasa', 'sar', 'hand', 'mat', 'spruta']);
+const ikoner = new Set(['hals', 'ora', 'nasa', 'sar', 'hand', 'mat', 'spruta']);
 
 D.FALL.forEach((f, i) => {
   const n = i + 1;

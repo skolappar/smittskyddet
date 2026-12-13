@@ -37,6 +37,17 @@ const SCEN = {
     <ellipse cx="70" cy="82" rx="12" ry="10" fill="#D6554A"/>
     <g stroke="#C9453D" stroke-width="3" stroke-linecap="round"><path d="M46 78 l-10 -4"/><path d="M46 88 l-10 4"/><path d="M94 78 l10 -4"/><path d="M94 88 l10 4"/></g>
   </svg>`,
+  /* ora: ett ansikte med ett öra som värker */
+  ora: () => `<svg viewBox="0 0 140 120" role="img" aria-label="Ett öra som värker">
+    <circle cx="58" cy="60" r="40" fill="#F0D9B0"/>
+    <path d="M36 52 l8 4 M60 52 l-8 4" stroke="#2C2A26" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="40" cy="60" r="3.5" fill="#2C2A26"/><circle cx="56" cy="60" r="3.5" fill="#2C2A26"/>
+    <path d="M38 80 q10 -7 20 0" stroke="#B98A5A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M94 42 q18 -4 20 16 q1 14 -10 20 q-6 4 -6 12 q-2 8 -10 6" fill="#EAC79A" stroke="#C99A64" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M100 52 q8 0 8 8 q0 6 -6 9" stroke="#C99A64" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="101" cy="64" r="7" fill="#D6554A" opacity=".85"/>
+    <g stroke="#C9453D" stroke-width="3" stroke-linecap="round"><path d="M120 40 l8 -6"/><path d="M124 60 l10 0"/><path d="M120 80 l8 6"/></g>
+  </svg>`,
   /* nasa: ansikte med näsa och små droppar */
   nasa: () => `<svg viewBox="0 0 140 120" role="img" aria-label="Ett ansikte med nysningar">
     <circle cx="56" cy="60" r="40" fill="#F0D9B0"/>
